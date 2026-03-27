@@ -1,0 +1,230 @@
+/* =========================
+   Global Reset & Base
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* =========================
+   Section Layout
+========================= */
+section {
+  padding: 80px 40px;
+  border-bottom: 1px solid #e0e0e0;
+  scroll-margin-top: 90px; /* Sticky navbar fix */
+}
+
+/* =========================
+   Typography
+========================= */
+h1 {
+  color: #0d47a1;
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+h2 {
+  color: #0d47a1;
+  font-size: 26px;
+  margin-bottom: 16px;
+}
+
+h3 {
+  color: #1565c0;
+  margin-bottom: 10px;
+}
+
+p {
+  line-height: 1.7;
+  font-size: 16px;
+  color: #444;
+}
+
+/* =========================
+   Buttons
+========================= */
+button {
+  padding: 12px 24px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  background-color: #0d47a1;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(13, 71, 161, 0.3);
+}
+
+button:disabled {
+  background-color: #b0bec5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* =========================
+   Cards
+========================= */
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  max-width: 1000px;
+  margin: auto;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Card hover (used in dashboards) */
+.card:hover {
+  transform: translateY(-2px);
+  transition: transform 0.3s ease;
+}
+
+/* =========================
+   Tables (Doctor Dashboard)
+========================= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  margin-top: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th {
+  background-color: #1976d2;
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+td,
+th {
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+tr:hover {
+  background-color: #f1f5fb;
+}
+
+/* Risk badges (Doctor Dashboard) */
+.risk-high {
+  color: #c62828;
+  font-weight: bold;
+}
+
+.risk-moderate {
+  color: #f57f17;
+  font-weight: bold;
+}
+
+.risk-low {
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+/* =========================
+   Navbar
+========================= */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   Inputs & Textarea
+========================= */
+input,
+textarea,
+select {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+textarea {
+  resize: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #1976d2;
+  box-shadow: 0 0 4px rgba(25, 118, 210, 0.4);
+}
+
+/* =========================
+   Lists
+========================= */
+ul {
+  margin-left: 20px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+/* =========================
+   Animations
+========================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   Responsive Design
+========================= */
+@media (max-width: 768px) {
+  section {
+    padding: 50px 20px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+}
